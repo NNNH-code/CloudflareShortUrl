@@ -1,0 +1,4 @@
+ADMIN_PASSWORD=dev-password-change-me
+SESSION_SECRET=dev-secret-change-me-to-a-long-random-string
+PBKDF2_ITERATIONS=10000
+SITE_UTC_OFFSET=480

@@ -1,0 +1,23 @@
+{
+  "name": "cf-shortlink",
+  "version": "1.0.0",
+  "private": true,
+  "description": "短链接服务，跑在 Cloudflare Workers 上，数据存 D1（SQLite）",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "check": "node --check worker.js",
+    "db:create": "wrangler d1 create shortlinks",
+    "db:init": "wrangler d1 execute shortlinks --file=./schema.sql --remote",
+    "db:init:local": "wrangler d1 execute shortlinks --file=./schema.sql --local",
+    "db:cleanup": "wrangler d1 execute shortlinks --remote --file=./cleanup.sql",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,8 @@
+name = "shortlink"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "shortlinks"
+database_id = "00000000-0000-0000-0000-000000000000"
